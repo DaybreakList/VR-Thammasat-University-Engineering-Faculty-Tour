@@ -1,0 +1,7 @@
+{
+  "name": "vr-tse-open-house-live-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node preview.mjs", "check": "node --check dist/app.js" }
+}

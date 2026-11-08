@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9d2339">
+  <meta name="description" content="Dashboard ตัวอย่าง VR Open House Live ของ Room 301 พร้อมสถานะกิจกรรม ตาราง และการจำลองอุปกรณ์ IoT">
+  <title>VR Open House Live · Room 301</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปเนื้อหา</a>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-13 5h2m4 0h2"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Zm6-3v15m6-12v15"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+  <symbol id="i-vr" viewBox="0 0 24 24"><path d="M5 6h14a3 3 0 0 1 3 3v7a2 2 0 0 1-2 2h-4l-4-3-4 3H4a2 2 0 0 1-2-2V9a3 3 0 0 1 3-3Z"/><circle cx="7" cy="11" r="2"/><circle cx="17" cy="11" r="2"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-3 8 3v16M2 21h20M9 21v-5h6v5M8 7h1m6 0h1m-8 4h1m6 0h1"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0"/><circle cx="12" cy="20" r=".7"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/><rect x="9" y="9" width="6" height="6" rx="1"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 10 7-10 7Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></symbol>
+</defs></svg>
+
+<aside class="sidebar">
+  <a class="brand" href="#overview" aria-label="VR TSE หน้าภาพรวม"><span class="brand-mark"><svg class="icon"><use href="#i-vr"/></svg></span><span><strong>VR TSE<span class="brand-dot">.</span></strong><small>OPEN HOUSE LIVE</small></span></a>
+  <div class="workspace-label">พื้นที่จัดกิจกรรม</div>
+  <div class="workspace"><span class="workspace-icon"><svg class="icon"><use href="#i-building"/></svg></span><div><strong>คณะวิศวกรรมศาสตร์</strong><small>มหาวิทยาลัยธรรมศาสตร์</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav aria-label="เมนูหลัก">
+    <a class="nav-link active" href="#overview"><svg class="icon"><use href="#i-grid"/></svg>ภาพรวมกิจกรรม<span class="nav-number">1</span></a>
+    <a class="nav-link" href="#schedule"><svg class="icon"><use href="#i-calendar"/></svg>ตารางกิจกรรม</a>
+    <a class="nav-link" href="#floor-map"><svg class="icon"><use href="#i-map"/></svg>แผนผังจุดกิจกรรม</a>
+    <a class="nav-link" href="#history"><svg class="icon"><use href="#i-clock"/></svg>ประวัติสถานะ</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="demo-tag"><span></span> INTERACTIVE DEMO</div><p>สำรวจคณะผ่าน VR<br>พร้อมข้อมูลกิจกรรมในมุมมองเดียว</p><div class="sidebar-footer">TSE VIRTUAL TOUR <span>01 / DEMO</span></div></div>
+</aside>
+
+<div class="app-shell">
+  <header class="topbar"><div class="breadcrumb">VR TSE <span>/</span> <strong>Open House Live</strong></div><div class="topbar-right"><span class="demo-mini">ข้อมูลจำลอง</span><span class="header-date">9 พ.ย. 2569</span><span class="avatar" aria-label="ตัวอย่างผู้จัดกิจกรรม">TS</span></div></header>
+  <main id="main">
+    <section id="overview" class="page-heading"><div><div class="eyebrow">EXPLORE. CONNECT. EXPERIENCE.</div><h1>ภาพรวมกิจกรรม<span class="heading-dot"></span></h1><p>รู้ว่าจุดไหนพร้อม แล้วไปสำรวจคณะด้วยกัน</p></div><button class="button primary" data-open-vr><svg class="icon"><use href="#i-vr"/></svg>ดูตัวอย่างใน VR<svg class="icon small"><use href="#i-arrow"/></svg></button></section>
+    <div class="demo-notice"><svg class="icon"><use href="#i-info"/></svg><p><strong>โหมดสาธิต</strong> ข้อมูลของ Room 301 เป็นข้อมูลจำลอง ยังไม่เชื่อมต่ออุปกรณ์ IoT หรือ Unity จริง</p><span class="reference-clock">เวลาในเดโม <b id="demo-time">10:12:00</b></span></div>
+
+    <section class="stats" aria-label="สรุปข้อมูลจำลอง">
+      <article class="stat"><div class="stat-top">จุดกิจกรรม<svg class="icon"><use href="#i-building"/></svg></div><div class="stat-value">01 <small>ห้อง</small></div><div class="stat-note">Room 301 · ชั้น 3</div></article>
+      <article class="stat"><div class="stat-top">รอบกิจกรรมทั้งหมด<svg class="icon"><use href="#i-calendar"/></svg></div><div class="stat-value">04 <small>รอบ</small></div><div class="stat-note">ตามกำหนดการตัวอย่าง</div></article>
+      <article class="stat"><div class="stat-top">รอบถัดไปตามตาราง<svg class="icon"><use href="#i-clock"/></svg></div><div class="stat-value" id="next-time">10:30 <small>น.</small></div><div class="stat-note" id="next-note">อีก 18 นาทีในเวลาเดโม</div></article>
+      <article class="stat"><div class="stat-top">อุปกรณ์จำลอง<svg class="icon"><use href="#i-wifi"/></svg></div><div class="stat-value connection-value"><span class="dot green" id="connection-dot"></span><span id="connection-label">ออนไลน์</span></div><div class="stat-note" id="device-note">เชื่อมต่อ 1 / 1 อุปกรณ์</div></article>
+    </section>
+
+    <div class="dashboard-grid">
+      <div class="main-column">
+        <section class="room-card" aria-labelledby="room-heading">
+          <div class="room-top"><span class="section-kicker">FEATURED ACTIVITY / จุดกิจกรรม</span><span class="pill live" id="room-status"><span class="dot"></span><span>กำลังสาธิต</span></span></div>
+          <div class="room-content"><div class="room-copy"><div class="room-location"><span>P04</span> ชั้น 3 · ห้องปฏิบัติการ</div><h2 id="room-heading">Room <em>301</em></h2><h3 id="current-activity">Smart Room: จากเซนเซอร์สู่ Dashboard</h3><p id="current-description">สัมผัสการทำงานของเซนเซอร์ และดูข้อมูลเปลี่ยนบน Dashboard ไปพร้อมกัน</p></div>
+            <div class="room-art" aria-hidden="true"><svg viewBox="0 0 260 185" fill="none"><path d="m26 104 109-62 105 61-109 63Z" fill="#eee8e2"/><path d="M26 104V47l109-62v57M135-15l105 61v57" stroke="#d9c9c4" stroke-width="2" transform="translate(0 30)"/><path d="m60 102 33-19 37 21-33 19Z" fill="#aa3347"/><path d="m60 102 37 21v10l-37-21Z" fill="#842338"/><path d="m97 123 33-19v10l-33 19Z" fill="#c36b77"/><path d="m151 103 27-16 31 18-27 16Z" fill="#d2c7bd"/><path d="m151 103 31 18v10l-31-18Z" fill="#b8aba0"/><path d="m182 121 27-16v10l-27 16Z" fill="#e3dbd3"/><path d="m89 59 38-22v30L89 89Z" fill="#fff" stroke="#bba8a2" stroke-width="2"/><path d="m96 61 7-4v12l-7 4Zm12-7 13-7v6l-13 7Zm0 10 13-7v6l-13 7Z" fill="#b64a5c"/><path d="m149 44 49 28v23l-49-28Z" fill="#f5ede6" stroke="#d0beb4"/><path d="m157 56 31 18m-31-10 18 10" stroke="#c7aea3" stroke-width="3"/><path d="m53 132 14 8m134-2 14-8" stroke="#b9aba1" stroke-width="2"/></svg><span>ROOM 301 / DEMO SPACE</span></div>
+          </div>
+          <div class="offline-warning" id="offline-warning" hidden><svg class="icon"><use href="#i-info"/></svg><span>อุปกรณ์ออฟไลน์ · สถานะล่าสุดอาจไม่เป็นปัจจุบัน</span></div>
+          <div class="room-meta"><div><span>ตามตารางขณะนี้</span><strong id="current-time">10:00–10:20 น.</strong></div><div><span>สถานะเปลี่ยนล่าสุด (จำลอง)</span><strong id="status-updated">10:00:00 น.</strong></div><button class="text-button" data-show-map>ดูตำแหน่งบนแผนผัง<svg class="icon small"><use href="#i-arrow"/></svg></button></div>
+        </section>
+
+        <section class="panel map-panel" id="floor-map" aria-labelledby="map-title"><div class="panel-heading"><div><h2 id="map-title">ห้องนี้อยู่ตรงไหน?</h2><p>แผนผังอ้างอิงจาก VR Tour Prototype</p></div><span class="neutral-pill">ชั้น 3</span></div>
+          <div class="floor-plan"><svg viewBox="0 0 680 240" role="img" aria-label="ทางเดินวงรอบสิบจุด เริ่ม P01 ทางซ้ายล่าง ห้อง301ที่P04ทางขวาล่าง ห้อง302ที่P07ทางขวาบน">
+            <defs><pattern id="map-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#dddcd9"/></pattern></defs><rect width="680" height="240" fill="url(#map-grid)"/>
+            <path d="M100 65H580V181H100Z" fill="none" stroke="#e2e4e2" stroke-width="24" stroke-linejoin="round"/><path d="M100 65H580V181H100Z" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>
+            <rect x="249" y="89" width="175" height="67" rx="9" fill="#f0efeb" stroke="#e3e1db"/><text x="336" y="117" class="map-courtyard" text-anchor="middle">TSE OPEN HOUSE</text><text x="336" y="137" class="map-sub" text-anchor="middle">ทางเดินชั้น 3 · ผังจำลอง</text>
+            <g fill="#fff" stroke="#bbc4c1" stroke-width="2"><circle cx="100" cy="65" r="5"/><circle cx="260" cy="65" r="5"/><circle cx="420" cy="65" r="5"/><circle cx="580" cy="65" r="5"/><circle cx="580" cy="123" r="5"/><circle cx="420" cy="181" r="5"/><circle cx="260" cy="181" r="5"/><circle cx="100" cy="123" r="5"/></g>
+            <circle cx="100" cy="181" r="7" fill="#526b67" stroke="white" stroke-width="3"/>
+            <g class="map-label"><text x="100" y="43" text-anchor="middle">P09 · INFO</text><text x="260" y="43" text-anchor="middle">P08</text><text x="420" y="43" text-anchor="middle">P07 · ROOM 302</text><text x="580" y="43" text-anchor="middle">P06</text><text x="607" y="127">P05</text><text x="420" y="207" text-anchor="middle">P03</text><text x="260" y="207" text-anchor="middle">P02</text><text x="100" y="207" text-anchor="middle">P01 · HOME</text><text x="74" y="127" text-anchor="end">P10</text></g>
+            <circle cx="580" cy="181" r="23" class="map-halo"/><circle cx="580" cy="181" r="10" class="map-room-dot" stroke="white" stroke-width="4"/>
+            <rect x="494" y="141" width="128" height="27" rx="7" class="map-room-label"/><text x="558" y="159" text-anchor="middle" class="map-room-text">P04 · ROOM 301</text>
+          </svg></div>
+          <div class="map-footer"><span><i class="legend-dot"></i><span id="map-status-label">Room 301 · กำลังสาธิต</span></span><span>จุดอื่นแสดงตำแหน่งเท่านั้น</span><button class="text-button" data-open-vr>ตัวอย่างแผงใน VR <svg class="icon small"><use href="#i-arrow"/></svg></button></div>
+        </section>
+
+        <section class="panel" id="schedule" aria-labelledby="schedule-title"><div class="panel-heading"><div><h2 id="schedule-title">ตารางกิจกรรม Room 301</h2><p>กำหนดการตัวอย่าง · แยกจากสถานะที่เจ้าหน้าที่แจ้ง</p></div><span class="neutral-pill"><svg class="icon small"><use href="#i-calendar"/></svg>9 พ.ย. 2569</span></div><div class="schedule-table"><table><thead><tr><th scope="col">เวลา</th><th scope="col">กิจกรรม</th><th scope="col">ตามกำหนดการ</th></tr></thead><tbody id="schedule-rows"></tbody></table></div></section>
+      </div>
+
+      <div class="side-column">
+        <section class="panel simulator" aria-labelledby="simulator-title"><div class="panel-heading"><div><span class="eyebrow">TRY IT YOURSELF</span><h2 id="simulator-title">ลองกดกล่อง IoT</h2></div><span class="sim-icon"><svg class="icon"><use href="#i-chip"/></svg></span></div><p class="panel-description">กดเปลี่ยนสถานะ แล้วดูข้อมูลในห้อง<br>แผนผัง และแผง VR เปลี่ยนตาม</p>
+          <div class="device-box"><div class="device-top"><span>TSE / ROOM 301</span><span class="device-led" id="device-led"></span></div><div class="device-screen"><span class="device-screen-label">ACTIVITY STATUS</span><strong id="device-status">กำลังสาธิต</strong><span id="device-screen-note">ESP32 SIMULATOR · CONNECTED</span></div><div class="device-buttons" role="group" aria-label="จำลองปุ่มบนอุปกรณ์ IoT"><button class="device-button ready" data-status="ready" aria-label="พร้อมรับผู้ชม" aria-pressed="false"><span><svg class="icon"><use href="#i-check"/></svg></span><small>พร้อมรับ</small></button><button class="device-button live selected" data-status="live" aria-label="กำลังสาธิต" aria-pressed="true"><span><svg class="icon"><use href="#i-play"/></svg></span><small>สาธิต</small></button><button class="device-button paused" data-status="paused" aria-label="พักชั่วคราว" aria-pressed="false"><span><svg class="icon"><use href="#i-pause"/></svg></span><small>พัก</small></button></div><span class="device-screw first"></span><span class="device-screw last"></span></div>
+          <div class="connection-control"><div><strong>เชื่อมต่ออุปกรณ์จำลอง</strong><small id="connection-helper">ลองปิดเพื่อดูเมื่อข้อมูลขาดหาย</small></div><button id="connection-toggle" class="switch" role="switch" aria-checked="true" aria-label="เชื่อมต่ออุปกรณ์จำลอง"><span></span></button></div>
+          <p class="sim-hint" id="sim-hint"><svg class="icon small"><use href="#i-info"/></svg>ทุกการเปลี่ยนค่าเดินเวลาเดโม 5 วินาที</p><button id="reset" class="button reset-button"><svg class="icon small"><use href="#i-refresh"/></svg>เริ่มสาธิตใหม่</button><p class="reset-note">คืนค่าเริ่มต้นและล้างประวัติที่คุณทดลอง</p>
+        </section>
+
+        <section class="panel history-panel" id="history" aria-labelledby="history-title"><div class="panel-heading"><div><h2 id="history-title">ความเคลื่อนไหวล่าสุด</h2><p>ประวัติในเดโมนี้ · ใหม่สุดอยู่บน</p></div><button id="export" class="icon-button" aria-label="ดาวน์โหลดประวัติ CSV" title="ดาวน์โหลดประวัติ CSV"><svg class="icon"><use href="#i-download"/></svg></button></div><ol id="history-list" class="history-list"></ol><div class="history-footer"><span class="dot gray"></span>ข้อมูลจำลอง ไม่ใช่บันทึกจากสถานที่จริง</div></section>
+        <div class="connection-story"><div class="story-line"><span><svg class="icon"><use href="#i-chip"/></svg></span><i></i><span><svg class="icon"><use href="#i-grid"/></svg></span><i></i><span><svg class="icon"><use href="#i-vr"/></svg></span></div><strong>ข้อมูลเดียวกัน ทุกมุมมอง</strong><p>แนวคิดการเชื่อมกล่อง IoT<br>Dashboard และ VR Tour</p></div>
+      </div>
+    </div>
+    <footer class="page-footer"><span>VR TSE VIRTUAL TOUR <b>×</b> OPEN HOUSE LIVE</span><span>ต้นแบบการแสดงผล · Room 301</span></footer>
+  </main>
+</div>
+
+<dialog id="vr-dialog" aria-labelledby="vr-title"><div class="dialog-header"><div><span class="eyebrow">VR INFORMATION PANEL</span><h2 id="vr-title">ตัวอย่างข้อมูลเมื่ออยู่ใน VR</h2></div><button class="icon-button" id="close-vr" aria-label="ปิดตัวอย่าง VR"><svg class="icon"><use href="#i-x"/></svg></button></div><div class="vr-scene"><div class="vr-grid"></div><div class="vr-scene-label">ภาพแสดงแนวคิด · ไม่ใช่ฉาก Unity จริง</div><div class="vr-info"><span class="vr-node">P04 / FLOOR 3</span><h3>Room 301</h3><span class="pill live" id="vr-status"></span><h4 id="vr-activity">Smart Room: จากเซนเซอร์สู่ Dashboard</h4><div class="vr-detail"><span>รอบถัดไปตามตาราง</span><strong id="vr-next">10:30 น.</strong></div><p id="vr-freshness">สถานะจำลอง · อัปเดต 10:00:00</p></div><div class="vr-reticle" aria-hidden="true">+</div></div><div class="dialog-footer"><p>ใช้ข้อมูลจำลองชุดเดียวกับ Dashboard<br><strong>ยังไม่ได้เชื่อมต่อ Unity หรือแว่น Pico</strong></p><button class="button primary" id="vr-map">ดูตำแหน่ง P04 <svg class="icon small"><use href="#i-map"/></svg></button></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<noscript><div class="noscript">เปิด JavaScript เพื่อทดลองเปลี่ยนสถานะและดูตารางกิจกรรม</div></noscript>
+</body>
+</html>

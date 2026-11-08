@@ -36,3 +36,9 @@ Thumbs.db
 *.p12
 *.pfx
 # Do not ignore DLL/SO/AAR/APK globally: the embedded PICO SDK includes these.
+# Dashboard checkout-local tooling and private hosting state.
+Demos/**/.openai/
+Demos/**/.sites-runtime/
+Demos/**/reference-starter/
+Demos/**/node_modules/
+Demos/**/outputs/
