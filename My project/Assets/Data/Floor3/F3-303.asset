@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-303
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-303
+  displayName: Room 303
+  panoramaMaterial: {fileID: 2100000, guid: 2501f9e69ea34266ad10da35d9a90b2c, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.49314, y: 0.28495}
+  outgoingLinks:
+  - label: Rooms 304 / 305
+    targetNode: {fileID: 11400000, guid: c8ec268a1b17480ba0eb7c6c0a2744be, type: 2}
+    localDirection: {x: -0.19134068, y: 0, z: -0.9815237}
+    arrivalHeading: {x: 0.1804513, y: 0, z: 0.9835839}
+    showArrowMarker: 1
+  - label: Rooms 311 / 314
+    targetNode: {fileID: 11400000, guid: 25d050103c674a918a474f9621f353a3, type: 2}
+    localDirection: {x: 0.40344897, y: 0, z: 0.9150021}
+    arrivalHeading: {x: 0.99523413, y: 0, z: 0.09751415}
+    showArrowMarker: 1
+  - label: Room 302
+    targetNode: {fileID: 11400000, guid: bef70f0f210544e49889c8fc4b9c4bd3, type: 2}
+    localDirection: {x: 0.3183729, y: 0, z: -0.94796556}
+    arrivalHeading: {x: -0.44490096, y: 0, z: 0.89557976}
+    showArrowMarker: 1

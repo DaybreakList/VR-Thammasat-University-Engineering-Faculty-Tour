@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F4-hall-northwest
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F4-hall-northwest
+  displayName: Northwest Hall
+  panoramaMaterial: {fileID: 2100000, guid: 7b8359f6877a4b3d97ab2642cdc6cf82, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.204301, y: 0.745694}
+  outgoingLinks:
+  - label: North Garden (by Stairs)
+    targetNode: {fileID: 11400000, guid: 70555747c41541a9be5ea1351049ec69, type: 2}
+    localDirection: {x: -0.08542588, y: 0, z: -0.99634457}
+    arrivalHeading: {x: -0.23832989, y: 0, z: 0.97118425}
+    showArrowMarker: 1
+  - label: West Elevator
+    targetNode: {fileID: 11400000, guid: 57f7dd8c46dc445c8ca6a734a476878a, type: 2}
+    localDirection: {x: -0.9819556, y: 0, z: 0.18911181}
+    arrivalHeading: {x: 0.24367821, y: 0, z: 0.96985614}
+    showArrowMarker: 1

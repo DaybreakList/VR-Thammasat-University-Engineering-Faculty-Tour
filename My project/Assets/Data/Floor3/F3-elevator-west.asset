@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-elevator-west
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-elevator-west
+  displayName: West Elevator
+  panoramaMaterial: {fileID: 2100000, guid: f924dbed06b84f36b9448288193dd8d9, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.21646, y: 0.56237}
+  outgoingLinks:
+  - label: Room 318
+    targetNode: {fileID: 11400000, guid: 06c4d63e63c44491ba7c30cb526428c8, type: 2}
+    localDirection: {x: 0.6611184, y: 0, z: 0.75028163}
+    arrivalHeading: {x: 0.38372877, y: 0, z: -0.9234459}
+    showArrowMarker: 1
+  - label: Rooms 311 / 314
+    targetNode: {fileID: 11400000, guid: 25d050103c674a918a474f9621f353a3, type: 2}
+    localDirection: {x: -0.9735554, y: 0, z: -0.22845091}
+    arrivalHeading: {x: 0.98880243, y: 0, z: -0.1492302}
+    showArrowMarker: 1

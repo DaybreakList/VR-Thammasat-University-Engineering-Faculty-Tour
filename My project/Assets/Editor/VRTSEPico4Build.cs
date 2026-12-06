@@ -26,7 +26,8 @@ namespace VRTSE.Editor
     [InitializeOnLoad]
     public static class VRTSEPico4Build
     {
-        private const string ScenePath = "Assets/Scenes/Prototype/Floor3Prototype.unity";
+        private static string ScenePath => Array.Find(EditorBuildSettings.scenes, scene => scene.enabled)?.path
+            ?? throw new InvalidOperationException("Enable a tour scene in Build Settings.");
         private const string OpenXRLoaderTypeName = "UnityEngine.XR.OpenXR.OpenXRLoader";
         private const string PicoSupportFeatureId = "com.unity.openxr.feature.pico";
         private const string PicoExtensionsFeatureId = "com.unity.openxr.pico.features";
@@ -112,16 +113,8 @@ namespace VRTSE.Editor
             {
                 ConfigurePico4Android();
 
-                string absoluteScenePath = Path.Combine(
-                    Application.dataPath,
-                    "Scenes/Prototype/Floor3Prototype.unity");
-                if (!File.Exists(absoluteScenePath))
-                    throw new FileNotFoundException("Floor3Prototype scene was not found.", absoluteScenePath);
-
-                EditorBuildSettings.scenes = new[]
-                {
-                    new EditorBuildSettingsScene(ScenePath, true),
-                };
+                if (!File.Exists(ScenePath))
+                    throw new FileNotFoundException("The selected tour scene was not found.", ScenePath);
 
                 if (!EditorUserBuildSettings.SwitchActiveBuildTarget(
                         BuildTargetGroup.Android,
@@ -143,7 +136,7 @@ namespace VRTSE.Editor
                 string apkPath = Path.Combine(outputDirectory, ApkName);
                 var options = new BuildPlayerOptions
                 {
-                    scenes = new[] { ScenePath },
+                    scenes = Array.ConvertAll(Array.FindAll(EditorBuildSettings.scenes, s => s.enabled), s => s.path),
                     locationPathName = apkPath,
                     target = BuildTarget.Android,
                     targetGroup = BuildTargetGroup.Android,

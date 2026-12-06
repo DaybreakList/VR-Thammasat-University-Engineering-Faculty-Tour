@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-lab-next-to-322
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-lab-next-to-322
+  displayName: Lab near Room 322
+  panoramaMaterial: {fileID: 2100000, guid: 2b23a8b854e54147b634e82b9f24eb84, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.68902, y: 0.75161}
+  outgoingLinks:
+  - label: Room 322
+    targetNode: {fileID: 11400000, guid: c5c7913abc9f486999d21f56e8e81fb9, type: 2}
+    localDirection: {x: 0.31958154, y: 0, z: 0.9475588}
+    arrivalHeading: {x: -0.7794911, y: 0, z: -0.6264132}
+    showArrowMarker: 1
+  - label: Laboratory Hallway
+    targetNode: {fileID: 11400000, guid: d936f5341fef41cfa3c7799e008053e8, type: 2}
+    localDirection: {x: -0.07389443, y: 0, z: -0.99726605}
+    arrivalHeading: {x: 0.02753251, y: 0, z: -0.9996209}
+    showArrowMarker: 1

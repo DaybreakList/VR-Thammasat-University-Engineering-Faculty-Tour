@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F4-407
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F4-407
+  displayName: Room 407
+  panoramaMaterial: {fileID: 2100000, guid: eb2e19612ed74472ab5404a2eaf0d99c, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.49319, y: 0.261398}
+  outgoingLinks:
+  - label: Hallway by East Elevator
+    targetNode: {fileID: 11400000, guid: c97b5464b0e14d60a4a2e95fff6bc446, type: 2}
+    localDirection: {x: 0.17553262, y: 0, z: 0.9844736}
+    arrivalHeading: {x: 0.64697164, y: 0, z: 0.7625141}
+    showArrowMarker: 1
+  - label: Southwest Hallway
+    targetNode: {fileID: 11400000, guid: 3809f24b3469427caacf69b6691698c9, type: 2}
+    localDirection: {x: -0.10647993, y: 0, z: -0.99431485}
+    arrivalHeading: {x: 0.8165819, y: 0, z: -0.5772295}
+    showArrowMarker: 1
+  - label: South Garden
+    targetNode: {fileID: 11400000, guid: 5f50ad22a6ec4ea6be2944f8e62938dd, type: 2}
+    localDirection: {x: -0.99541366, y: 0, z: -0.095664226}
+    arrivalHeading: {x: -0.9739281, y: 0, z: -0.22685693}
+    showArrowMarker: 1

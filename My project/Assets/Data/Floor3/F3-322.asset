@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-322
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-322
+  displayName: Room 322
+  panoramaMaterial: {fileID: 2100000, guid: bcc8e0ce54de4c6ca66f4f80231841b6, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.57622, y: 0.79892}
+  outgoingLinks:
+  - label: Room 321
+    targetNode: {fileID: 11400000, guid: 0e462fbc15cd4e05b4051d27912eeb10, type: 2}
+    localDirection: {x: -0.6072591, y: 0, z: -0.79450387}
+    arrivalHeading: {x: -0.52675253, y: 0, z: 0.8500187}
+    showArrowMarker: 1
+  - label: Lab near Room 322
+    targetNode: {fileID: 11400000, guid: 90d68f13c210433f8209a8f8d7333209, type: 2}
+    localDirection: {x: 0.99406993, y: 0, z: -0.10874292}
+    arrivalHeading: {x: -0.28297102, y: 0, z: -0.9591285}
+    showArrowMarker: 1

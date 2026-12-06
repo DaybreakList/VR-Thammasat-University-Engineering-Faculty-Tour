@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-301
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-301
+  displayName: Room 301
+  panoramaMaterial: {fileID: 2100000, guid: 5503b29d3d6447b7a12a0637f5c2423a, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.52515, y: 0.53011}
+  outgoingLinks:
+  - label: Room 302
+    targetNode: {fileID: 11400000, guid: bef70f0f210544e49889c8fc4b9c4bd3, type: 2}
+    localDirection: {x: 0.16674994, y: 0, z: -0.9859992}
+    arrivalHeading: {x: 0.4604328, y: 0, z: -0.8876946}
+    showArrowMarker: 1

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F1-front-register-room
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F1-01
+  displayName: Registration Office
+  panoramaMaterial: {fileID: 2100000, guid: 4a8abedf2cdc4aa8addbbb23ca2bb03a, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.0476, y: 0.0714}
+  outgoingLinks:
+  - label: Co-space Front 2
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: 2cbaff5059bf4d3f8f020520cc01d86b, type: 2}
+    localDirection: {x: -0.15576975, y: 0, z: 0.9877934}
+    arrivalHeading: {x: 0.5060273, y: 0, z: -0.8625175}
+  - label: West Hallway
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: e0bbcabac4d6498f9867d66fd5382207, type: 2}
+    localDirection: {x: -0.2627905, y: 0, z: -0.96485287}
+    arrivalHeading: {x: -0.97357905, y: 0, z: 0.22835018}

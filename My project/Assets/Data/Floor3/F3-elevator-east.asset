@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-elevator-east
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-elevator-east
+  displayName: East Elevator
+  panoramaMaterial: {fileID: 2100000, guid: 91dc5ba57b5246c9a406b4cbc19d2995, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.7721, y: 0.46344}
+  outgoingLinks:
+  - label: Laboratory Hallway
+    targetNode: {fileID: 11400000, guid: d936f5341fef41cfa3c7799e008053e8, type: 2}
+    localDirection: {x: -0.62670237, y: 0, z: -0.77925867}
+    arrivalHeading: {x: -0.1530744, y: 0, z: -0.9882147}
+    showArrowMarker: 1
+  - label: Rooms 304 / 305
+    targetNode: {fileID: 11400000, guid: c8ec268a1b17480ba0eb7c6c0a2744be, type: 2}
+    localDirection: {x: 0.30905065, y: 0, z: 0.9510456}
+    arrivalHeading: {x: -0.9177961, y: 0, z: -0.3970522}
+    showArrowMarker: 1

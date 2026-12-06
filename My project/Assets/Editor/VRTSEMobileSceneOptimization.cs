@@ -14,7 +14,9 @@ namespace VRTSE.Editor
         public void OnProcessScene(Scene scene, BuildReport report)
         {
             if (report == null || report.summary.platform != BuildTarget.Android ||
-                scene.path != "Assets/Scenes/Prototype/Floor3Prototype.unity")
+                (scene.path != "Assets/Scenes/Prototype/Floor3Prototype.unity" &&
+                 scene.path != "Assets/Scenes/Floor1.unity" && scene.path != "Assets/Scenes/Floor3.unity" &&
+                 scene.path != "Assets/Scenes/Floor4.unity" && scene.path != "Assets/Scenes/Floor7.unity"))
                 return;
 
             int removed = 0;

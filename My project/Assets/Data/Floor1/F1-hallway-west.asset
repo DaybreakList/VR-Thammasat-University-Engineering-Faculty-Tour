@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F1-hallway-west
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F1-11
+  displayName: West Hallway
+  panoramaMaterial: {fileID: 2100000, guid: b2e15c05027245d6b714e98bec6591ee, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.0476, y: 0.3571}
+  outgoingLinks:
+  - label: Registration Office
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: de439d24e19c4caea5d26f5ed1ebdd50, type: 2}
+    localDirection: {x: 0.9191355, y: 0, z: -0.39394158}
+    arrivalHeading: {x: -0.18738043, y: 0, z: 0.9822874}
+  - label: Northwest Hall
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: 01765cc0425e471d86892ad438bd2649, type: 2}
+    localDirection: {x: -0.9795802, y: 0, z: 0.20105354}
+    arrivalHeading: {x: 0.87963265, y: 0, z: -0.47565368}

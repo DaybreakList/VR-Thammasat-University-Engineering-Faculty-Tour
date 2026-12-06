@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F7-hall-south
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F7-hall-south
+  displayName: South Hall
+  panoramaMaterial: {fileID: 2100000, guid: 91b72918560f4cd5a69f41c7282338a1, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.491667, y: 0.228306}
+  outgoingLinks:
+  - label: Room 703
+    targetNode: {fileID: 11400000, guid: 6447974d20b54b5e905b2a0334a8d772, type: 2}
+    localDirection: {x: -0.87284636, y: 0, z: 0.48799503}
+    arrivalHeading: {x: -0.999849, y: 0, z: -0.017375369}
+    showArrowMarker: 1
+  - label: Room 705
+    targetNode: {fileID: 11400000, guid: 8244a0bdfee944459afbbe8606df387b, type: 2}
+    localDirection: {x: -0.5794091, y: 0, z: -0.8150369}
+    arrivalHeading: {x: 0.5198065, y: 0, z: -0.85428405}
+    showArrowMarker: 1

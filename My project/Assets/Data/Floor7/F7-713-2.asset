@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F7-713-2
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F7-713-2
+  displayName: Room 713-2
+  panoramaMaterial: {fileID: 2100000, guid: 32eccecebf194267ae7163bec12a7ecd, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.428788, y: 0.742769}
+  outgoingLinks:
+  - label: Rooms 713-1 / 712
+    targetNode: {fileID: 11400000, guid: 1c765f49821f4a29b618b4f3f8ef64cb, type: 2}
+    localDirection: {x: 0.20402355, y: 0, z: 0.978966}
+    arrivalHeading: {x: -0.232154, y: 0, z: 0.972679}
+    showArrowMarker: 1
+  - label: Room 714
+    targetNode: {fileID: 11400000, guid: e79745763e214dde8f31b6fe5886a31f, type: 2}
+    localDirection: {x: -0.16283886, y: 0, z: -0.9866527}
+    arrivalHeading: {x: 0.2335681, y: 0, z: -0.9723404}
+    showArrowMarker: 1

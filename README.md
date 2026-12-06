@@ -3,7 +3,11 @@
 โครงการทัวร์เสมือนจริงคณะวิศวกรรมศาสตร์ มหาวิทยาลัยธรรมศาสตร์
 รายวิชา CN360: Digital and Microcontroller System Development
 
-## ทดลองบน Windows
+## ทัวร์ภาพถ่าย 360° สำหรับทีม
+
+เปิด `My project` ใน Unity **6000.5.9f1** แล้วเปิด `Assets/Scenes/Floor1.unity` และกด Play เพื่อเริ่มที่ Northwest Hall ทัวร์มี 55 จุดในชั้น 1, 3, 4 และ 7 ใช้วงแหวนเพื่อเดิน ปุ่ม **Map** เพื่อดูตำแหน่ง และปุ่มเลขชั้นมุมขวาบนเพื่อเปลี่ยนชั้น อ่านวิธีตรวจเส้นทางและบันทึกมุมกล้องได้ใน [คู่มือทัวร์สี่ชั้น](Docs/FOUR_FLOOR_TOUR.md)
+
+## ทดลองต้นแบบรุ่นก่อนบน Windows
 
 ดาวน์โหลด [Windows x64 Prototype ZIP](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/download/prototype-windows-2026-10-25/VR_TSE_Virtual_Tour_Windows_x64_2026-10-25.zip)
 หรือดูรายละเอียดและ checksum ที่หน้า [Release](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/tag/prototype-windows-2026-10-25)
@@ -17,7 +21,7 @@
 ดาวน์โหลด [ชุดเดโม ZIP](Demos/VR_Open_House_Live_Room301_Demo.zip) แตกไฟล์แล้วเปิด `dist/index.html` ด้วยเว็บเบราว์เซอร์
 ข้อมูลทั้งหมดเป็นข้อมูลจำลอง ยังไม่เชื่อม ESP32, API หรือ Unity/Pico จริง อ่าน [คู่มือพรีเซนต์และแผนพัฒนาต่อ](Docs/OPEN_HOUSE_LIVE.md)
 
-## ระบบ VR Tour ที่พัฒนาแล้ว
+## ฟีเจอร์ของต้นแบบ Floor3Prototype
 
 - เส้นทางภาพ 360 จำลอง 10 จุด เชื่อมเป็นวงสี่เหลี่ยม เดินผ่าน Hotspot ได้ทั้งสองทิศทาง
 - แผนที่แสดงตำแหน่งและเส้นทาง โดยเลือกจุดหมายจากตำแหน่งปัจจุบันได้
@@ -25,15 +29,13 @@
 - ห้อง 301 แบบ 3D สำหรับทดลอง Teleport และกลับสู่ทางเดิน
 - รองรับ XR Device Simulator บนคอม และผู้ใช้ยืนยันว่าทดสอบ Prototype บน Windows และ Pico 4 ผ่านแล้ว
 
-ภาพสถานที่และ UX/UI ปัจจุบันเป็นแบบทดลอง จะพัฒนารูปแบบให้เหมาะกับการใช้งานจริงมากขึ้น
-งานถัดไปคือเตรียมภาพ 360 ของสถานที่จริง ปรับจุดทัวร์และ UX/UI และพิจารณาเชื่อม IoT ตามขอบเขตที่ตกลง
 
 ## เปิดโปรเจกต์สำหรับทีม
 
 1. Clone Repository นี้ แล้วเปิดโฟลเดอร์ `My project` ผ่าน Unity Hub
 2. ใช้ Unity **6000.5.9f1** และเปิดใช้งาน Unity Personal ของผู้พัฒนาแต่ละคน
 3. รอ Package Manager ดาวน์โหลด Dependencies และ Import ให้เสร็จ
-4. เปิด `Assets/Scenes/Prototype/Floor3Prototype.unity` แล้วกด Play
+4. เปิด `Assets/Scenes/Floor1.unity` แล้วกด Play เพื่อทดสอบทัวร์ภาพจริงทั้งสี่ชั้น
 5. ขณะใช้ Simulator ต้องเลือกควบคุม Controller ก่อน จึงใช้ Ray ชี้ปุ่มและกด Trigger ได้
 
 การเปิดครั้งแรกอาจใช้เวลาหลายนาทีและต้องใช้อินเทอร์เน็ต

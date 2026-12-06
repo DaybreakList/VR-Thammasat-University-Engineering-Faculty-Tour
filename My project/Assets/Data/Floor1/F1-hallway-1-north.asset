@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F1-hallway-1-north
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F1-09
+  displayName: North Hallway 1
+  panoramaMaterial: {fileID: 2100000, guid: ced90ee214604014b824be6ecb068157, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.219, y: 0.7143}
+  outgoingLinks:
+  - label: Northwest Hall
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: 01765cc0425e471d86892ad438bd2649, type: 2}
+    localDirection: {x: -0.041753512, y: 0, z: -0.999128}
+    arrivalHeading: {x: 0.8729298, y: 0, z: -0.4878458}
+  - label: Printer Area
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: b9c8355dbbf94a1c804e4b2544d676d5, type: 2}
+    localDirection: {x: -0.16344158, y: 0, z: 0.986553}
+    arrivalHeading: {x: -0.132271, y: 0, z: 0.9912136}

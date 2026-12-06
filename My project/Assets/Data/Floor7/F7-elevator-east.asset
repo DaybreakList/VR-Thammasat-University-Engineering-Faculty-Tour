@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F7-elevator-east
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F7-elevator-east
+  displayName: East Elevator
+  panoramaMaterial: {fileID: 2100000, guid: bb954ef2e2f74f6c94bd8b94682ea8d9, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.783333, y: 0.445248}
+  outgoingLinks:
+  - label: Room 717 (Point 1)
+    targetNode: {fileID: 11400000, guid: 7362c448eed54fe3880b5e9796b79ea1, type: 2}
+    localDirection: {x: 0.40969062, y: 0, z: 0.91222453}
+    arrivalHeading: {x: 0.99997365, y: 0, z: 0.0072560194}
+    showArrowMarker: 1
+  - label: Elevator Hall
+    targetNode: {fileID: 11400000, guid: 23740e1fdd7d4ba18d2554c9efdfc94c, type: 2}
+    localDirection: {x: -0.15618606, y: 0, z: -0.98772764}
+    arrivalHeading: {x: 0.5211904, y: 0, z: 0.85344046}
+    showArrowMarker: 1

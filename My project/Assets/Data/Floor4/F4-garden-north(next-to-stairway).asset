@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F4-garden-north(next-to-stairway)
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F4-garden-north(next-to-stairway)
+  displayName: North Garden (by Stairs)
+  panoramaMaterial: {fileID: 2100000, guid: a1948a6dd1784d7c982c0af12c09f146, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.447312, y: 0.739615}
+  outgoingLinks:
+  - label: Northwest Hall
+    targetNode: {fileID: 11400000, guid: 85604dd7029e4d20aa0bc7e80d16f23b, type: 2}
+    localDirection: {x: 0.114734374, y: 0, z: -0.9933962}
+    arrivalHeading: {x: -0.999843, y: 0, z: 0.017696}
+    showArrowMarker: 1
+  - label: North Hallway
+    targetNode: {fileID: 11400000, guid: ffa702ad4716451485377c4d37252b94, type: 2}
+    localDirection: {x: -0.15622975, y: 0, z: 0.9877207}
+    arrivalHeading: {x: -0.9992823, y: 0, z: -0.037879486}
+    showArrowMarker: 1
+  - label: North Garden
+    targetNode: {fileID: 11400000, guid: d9c3708b5a074ca6a63873ab06167e61, type: 2}
+    localDirection: {x: 0.99997693, y: 0, z: 0.006795451}
+    arrivalHeading: {x: 0.9906863, y: 0, z: 0.13616407}
+    showArrowMarker: 1

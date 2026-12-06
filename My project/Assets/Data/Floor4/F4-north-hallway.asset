@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F4-north-hallway
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F4-north-hallway
+  displayName: North Hallway
+  panoramaMaterial: {fileID: 2100000, guid: ef9e9a13930c4da791bbd24cda1e502f, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.663082, y: 0.742655}
+  outgoingLinks:
+  - label: North Garden (by Stairs)
+    targetNode: {fileID: 11400000, guid: 70555747c41541a9be5ea1351049ec69, type: 2}
+    localDirection: {x: 0.9997917, y: 0, z: 0.020411242}
+    arrivalHeading: {x: 0.16284795, y: 0, z: -0.9866512}
+    showArrowMarker: 1
+  - label: Room 424
+    targetNode: {fileID: 11400000, guid: 4658b3ecf4e04237a2745cf47b9f61a8, type: 2}
+    localDirection: {x: -0.99883187, y: 0, z: -0.048320938}
+    arrivalHeading: {x: -0.30863515, y: 0, z: -0.9511805}
+    showArrowMarker: 1

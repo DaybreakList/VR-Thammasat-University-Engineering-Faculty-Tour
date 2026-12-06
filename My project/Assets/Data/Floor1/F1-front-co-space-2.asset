@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F1-front-co-space-2
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F1-02
+  displayName: Co-space Front 2
+  panoramaMaterial: {fileID: 2100000, guid: 78d6e20abbcf44d2b894ed3646091d37, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.2095, y: 0.0714}
+  outgoingLinks:
+  - label: Co-space Front 1
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: ca93cdb6d57e44d09124109d6516a5c2, type: 2}
+    localDirection: {x: 0.4095683, y: 0, z: -0.9122795}
+    arrivalHeading: {x: 0.9941504, y: 0, z: -0.10800489}
+  - label: Registration Office
+    showArrowMarker: 1
+    targetNode: {fileID: 11400000, guid: de439d24e19c4caea5d26f5ed1ebdd50, type: 2}
+    localDirection: {x: -0.526477, y: 0, z: 0.8501894}
+    arrivalHeading: {x: -0.47561064, y: 0, z: -0.8796559}

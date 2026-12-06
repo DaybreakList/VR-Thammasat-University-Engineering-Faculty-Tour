@@ -10,10 +10,19 @@ namespace VRTSE.Tour
         [SerializeField] private string label;
         [SerializeField] private TourNodeData targetNode;
         [SerializeField] private Vector3 localDirection = Vector3.forward;
+        // A zero vector keeps the current view on routes that have not been calibrated.
+        [SerializeField] private Vector3 arrivalHeading;
+        [SerializeField] private bool showArrowMarker;
+        public bool ShowArrowMarker => showArrowMarker;
 
         public string Label => label;
         public TourNodeData TargetNode => targetNode;
         public Vector3 LocalDirection => localDirection;
+        public Vector3 ArrivalHeading => arrivalHeading;
+
+#if UNITY_EDITOR
+        public void SetArrivalHeading(Vector3 heading) => arrivalHeading = heading;
+#endif
 
         public TourNodeLink(string label, TourNodeData targetNode, Vector3 localDirection)
         {

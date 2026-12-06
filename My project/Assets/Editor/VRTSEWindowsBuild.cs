@@ -12,7 +12,8 @@ namespace VRTSE.Editor
     [InitializeOnLoad]
     public static class VRTSEWindowsBuild
     {
-        private const string ScenePath = "Assets/Scenes/Prototype/Floor3Prototype.unity";
+        private static string ScenePath => Array.Find(EditorBuildSettings.scenes, scene => scene.enabled)?.path
+            ?? throw new InvalidOperationException("Enable a tour scene in Build Settings.");
         private const string LogPrefix = "[VR TSE Windows Build]";
         private const string ExecutableName = "VR_TSE_Virtual_Tour.exe";
 
@@ -81,15 +82,8 @@ namespace VRTSE.Editor
             s_Building = true;
             try
             {
-                string absoluteScenePath = Path.Combine(Application.dataPath, "Scenes/Prototype/Floor3Prototype.unity");
-                if (!File.Exists(absoluteScenePath))
-                    throw new FileNotFoundException("Floor3Prototype scene was not found.", absoluteScenePath);
-
-                // Preserve SampleScene in the project, but make the prototype the only startup scene in this build.
-                EditorBuildSettings.scenes = new[]
-                {
-                    new EditorBuildSettingsScene(ScenePath, true),
-                };
+                if (!File.Exists(ScenePath))
+                    throw new FileNotFoundException("The selected tour scene was not found.", ScenePath);
 
                 if (!EditorUserBuildSettings.SwitchActiveBuildTarget(
                         BuildTargetGroup.Standalone,
@@ -109,7 +103,7 @@ namespace VRTSE.Editor
                 string executablePath = Path.Combine(outputDirectory, ExecutableName);
                 var options = new BuildPlayerOptions
                 {
-                    scenes = new[] { ScenePath },
+                    scenes = Array.ConvertAll(Array.FindAll(EditorBuildSettings.scenes, s => s.enabled), s => s.path),
                     locationPathName = executablePath,
                     target = BuildTarget.StandaloneWindows64,
                     targetGroup = BuildTargetGroup.Standalone,

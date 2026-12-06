@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ad9eb92c3f9d74d9caa4759c0eee6a, type: 3}
+  m_Name: F3-320(inside)
+  m_EditorClassIdentifier: Assembly-CSharp::VRTSE.Tour.TourNodeData
+  nodeId: F3-320(inside)
+  displayName: Inside Room 320
+  panoramaMaterial: {fileID: 2100000, guid: 2786942e2bf343c58260e08c17760dbf, type: 2}
+  initialYaw: 0
+  mapPosition: {x: 0.34527, y: 0.87742}
+  outgoingLinks:
+  - label: Rooms 319 / 320
+    targetNode: {fileID: 11400000, guid: 9cf4f124657646fe965a45ffe9171377, type: 2}
+    localDirection: {x: 0.08684875, y: 0, z: 0.99622154}
+    arrivalHeading: {x: -0.93344235, y: 0, z: 0.35872746}
+    showArrowMarker: 1
