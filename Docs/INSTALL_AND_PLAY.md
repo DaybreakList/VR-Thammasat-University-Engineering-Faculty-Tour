@@ -8,7 +8,7 @@
 
 ### 1. เตรียมไฟล์บนคอม
 
-1. ขอไฟล์ `VR_TSE_Four_Floor_Tour_PICO4_42176ba.apk` ขนาด 303,065,260 ไบต์จากทีม เก็บไว้ใน Downloads หรือ [สร้าง APK เอง](DEVELOPMENT.md#build-pico-4) แล้วแก้ชื่อและพาธในคำสั่งให้ตรงกับไฟล์ที่สร้าง
+1. [ดาวน์โหลด APK สี่ชั้นสำหรับ PICO 4](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/download/pico4-four-floors-42176ba/VR_TSE_Four_Floor_Tour_PICO4_42176ba.apk) ขนาด 303,065,260 ไบต์ เก็บไว้ใน Downloads หาก [สร้าง APK เอง](DEVELOPMENT.md#build-pico-4) ให้แก้ชื่อและพาธในคำสั่งให้ตรงกับไฟล์ที่สร้าง
 2. ดาวน์โหลด [Android SDK Platform-Tools สำหรับ Windows](https://developer.android.com/tools/releases/platform-tools) แตก ZIP แล้วเปิดโฟลเดอร์ที่มี `adb.exe` ถ้ามี Android SDK อยู่แล้ว ใช้โฟลเดอร์ `platform-tools` เดิมได้
 3. คลิกแถบที่อยู่ใน File Explorer พิมพ์ `powershell` แล้วกด Enter ถ้าเก็บไฟล์ที่อื่น ให้แก้บรรทัดแรกเป็นพาธ APK ที่ดาวน์โหลด
 

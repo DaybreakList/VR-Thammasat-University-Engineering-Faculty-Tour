@@ -9,10 +9,10 @@
 
 | อุปกรณ์ | ไฟล์สำหรับทดลอง | เริ่มใช้งาน |
 |---|---|---|
-| PICO 4 | ขอ APK รุ่น 42176ba จากทีม หรือ [Build ด้วย Unity](Docs/DEVELOPMENT.md#build-pico-4) | [ติดตั้งผ่าน USB และ ADB](Docs/INSTALL_AND_PLAY.md#pico-4) แล้วเปิด VR TSE Virtual Tour |
+| PICO 4 | [ดาวน์โหลด APK สี่ชั้น (303 MB)](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/download/pico4-four-floors-42176ba/VR_TSE_Four_Floor_Tour_PICO4_42176ba.apk) | [ติดตั้งผ่าน USB และ ADB](Docs/INSTALL_AND_PLAY.md#pico-4) แล้วเปิด VR TSE Virtual Tour |
 | Windows x64 | [ZIP สี่ชั้น](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/download/windows-x64-four-floors-bf487fc/VR_TSE_Four_Floor_Tour_Windows_x64_bf487fc.zip) | แตกไฟล์ทั้งหมด แล้วเปิด `VR_TSE_Virtual_Tour.exe` |
 
-**APK สี่ชั้นใช้ชื่อ `VR_TSE_Four_Floor_Tour_PICO4_42176ba.apk`** ไฟล์ `VR_TSE_Virtual_Tour_Pico4.apk` ที่อยู่ระดับบนสุดของคลังเป็นต้นแบบรุ่นเก่า
+ดูรายละเอียดและไฟล์ตรวจสอบ SHA-256 ได้ที่ [PICO 4 Release รุ่นทดสอบ](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/tag/pico4-four-floors-42176ba) ไฟล์ `VR_TSE_Virtual_Tour_Pico4.apk` ที่อยู่ระดับบนสุดของคลังเป็นต้นแบบรุ่นเก่า
 
 เล็งวงแหวนเพื่อดูชื่อปลายทาง กด Trigger เพื่อวาร์ป ใช้ **Map** มุมซ้ายบนเพื่อดูหมุดสีส้ม และชี้เลขชั้นมุมขวาบนเพื่อเปิดรายการชั้น
 
