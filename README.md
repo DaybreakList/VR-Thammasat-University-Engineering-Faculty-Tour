@@ -3,7 +3,24 @@
 โครงการทัวร์เสมือนจริงคณะวิศวกรรมศาสตร์ มหาวิทยาลัยธรรมศาสตร์
 รายวิชา CN360: Digital and Microcontroller System Development
 
-## ทัวร์ภาพถ่าย 360° สำหรับทีม
+## ทดลองทัวร์ 360° สี่ชั้น
+
+สำรวจชั้น 1, 3, 4 และ 7 จากภาพจริง 55 จุด เดินไปกลับได้ 56 คู่เส้นทาง เริ่มที่ Northwest Hall ชั้น 1
+
+| อุปกรณ์ | ไฟล์สำหรับทดลอง | เริ่มใช้งาน |
+|---|---|---|
+| PICO 4 | ขอ APK รุ่น 42176ba จากทีม หรือ [Build ด้วย Unity](Docs/DEVELOPMENT.md#build-pico-4) | [ติดตั้งผ่าน USB และ ADB](Docs/INSTALL_AND_PLAY.md#pico-4) แล้วเปิด VR TSE Virtual Tour |
+| Windows x64 | [ZIP สี่ชั้น](https://github.com/DaybreakList/VR-Thammasat-University-Engineering-Faculty-Tour/releases/download/windows-x64-four-floors-bf487fc/VR_TSE_Four_Floor_Tour_Windows_x64_bf487fc.zip) | แตกไฟล์ทั้งหมด แล้วเปิด `VR_TSE_Virtual_Tour.exe` |
+
+**APK สี่ชั้นใช้ชื่อ `VR_TSE_Four_Floor_Tour_PICO4_42176ba.apk`** ไฟล์ `VR_TSE_Virtual_Tour_Pico4.apk` ที่อยู่ระดับบนสุดของคลังเป็นต้นแบบรุ่นเก่า
+
+เล็งวงแหวนเพื่อดูชื่อปลายทาง กด Trigger เพื่อวาร์ป ใช้ **Map** มุมซ้ายบนเพื่อดูหมุดสีส้ม และชี้เลขชั้นมุมขวาบนเพื่อเปิดรายการชั้น
+
+- [วิธีติดตั้ง ใช้คอนโทรลเลอร์ ทดลองบน Windows และแก้ปัญหา](Docs/INSTALL_AND_PLAY.md)
+- [System Architecture และตัวอย่างการวาร์ปจากห้อง 302 ไป 301](Docs/SYSTEM_ARCHITECTURE.md)
+- [สไลด์ Final Presentation](VR%20Thammasat%20Engineering%20Tour%20-%20Final.pdf)
+
+## เปิดทัวร์ใน Unity
 
 เปิด `My project` ใน Unity **6000.5.9f1** แล้วเปิด `Assets/Scenes/Floor1.unity` และกด Play เพื่อเริ่มที่ Northwest Hall ทัวร์มี 55 จุดในชั้น 1, 3, 4 และ 7 ใช้วงแหวนเพื่อเดิน ปุ่ม **Map** เพื่อดูตำแหน่ง และปุ่มเลขชั้นมุมขวาบนเพื่อเปลี่ยนชั้น อ่านวิธีตรวจเส้นทางและบันทึกมุมกล้องได้ใน [คู่มือทัวร์สี่ชั้น](Docs/FOUR_FLOOR_TOUR.md)
 
@@ -69,7 +86,3 @@ Lab_Instra360/     งานทดลองกล้องเดิมของ�
 - [ผังเส้นทาง 10 จุด](RECTANGULAR_LOOP.md)
 - [การปรับประสิทธิภาพและผลตรวจ](OPTIMIZATION_REPORT.md)
 - [เครดิตและแหล่งที่มาของ Asset](CREDITS.md)
-
-ไฟล์ PDF รายงานและเอกสารที่ทีมเคยอัปโหลดไว้ยังอยู่ใน Repository ตามเดิม
-ไฟล์ `VR_TSE_Virtual_Tour_Pico4.apk` ที่อยู่ระดับบนสุดเป็นไฟล์ที่เคยอัปโหลดไว้
-APK ดังกล่าวเป็นไฟล์เก่า ส่วน APK วันที่ 27 ตุลาคม 2569 ที่ผู้ใช้ทดสอบ Pico 4 ผ่านยังไม่ได้แนบเพิ่มในการอัปเดต Dashboard ครั้งนี้

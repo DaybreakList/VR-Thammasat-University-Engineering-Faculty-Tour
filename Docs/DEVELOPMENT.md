@@ -8,7 +8,7 @@
 - หากจะ Build สำหรับ Pico: Android Build Support, Android SDK/NDK และ OpenJDK
 
 เปิดโฟลเดอร์ `My project` ผ่าน Unity Hub และรอ Import เสร็จก่อนเริ่มงาน
-ฉากหลักคือ `Assets/Scenes/Prototype/Floor3Prototype.unity`
+เปิด `Assets/Scenes/Floor1.unity` ตรวจรายการฉากที่เปิดใช้ใน Build Profiles ให้เรียง Floor1, Floor3, Floor4, Floor7 โดยปิด Floor3Prototype ทั้ง Windows และ Android ใช้รายการฉากที่เปิดใช้นี้
 ไม่ต้อง Import Samples ซ้ำ เพราะไฟล์ที่โปรเจกต์ใช้ถูกเก็บไว้ใน Assets แล้ว
 
 ## Build Windows
@@ -37,7 +37,11 @@ adb install -r VR_TSE_Virtual_Tour_Pico4.apk
 ทดสอบการกด Trigger, การอ่าน UI, Teleport และประสิทธิภาพบนแว่นจริง
 ผลทดสอบบนคอมไม่แทนผลทดสอบ Pico 4
 
-## โครงสร้างข้อมูลทัวร์
+## ทัวร์ภาพจริง
+
+ดู [System Architecture](SYSTEM_ARCHITECTURE.md) และ [การตั้งทิศด้วย F8/F9](FOUR_FLOOR_TOUR.md) ข้อมูลแต่ละชั้นอยู่ใน `Assets/Data/FloorN` ส่วนวิธีติดตั้งไฟล์จาก Release อยู่ใน [คู่มือผู้ทดลอง](INSTALL_AND_PLAY.md)
+
+## โครงสร้างต้นแบบเดิม Floor3Prototype
 
 `Assets/Data/TourNodes` เก็บจุดภาพ P01-P10 พร้อมตำแหน่งบนแผนที่และ Outgoing Links
 แต่ละจุดมี Panorama Material ของตนเอง ส่วนจุดที่เพิ่มใหม่ยังใช้ Texture จำลองร่วมกันบางภาพ
